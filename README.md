@@ -1,57 +1,88 @@
-
-<!--
-**Sachit-281206/sachit-281206** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:36BCF7,100:6A5ACD&section=header"/>
-
 <div align="center">
 
-<h1>👨‍💻 Sachit</h1>
-
-<h3>⚡ Code • Learn • Build • Repeat ⚡</h3>
-
-<br>
-
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;AI+Enthusiast;Problem+Solver;Continuous+Learner" alt="Typing SVG" />
-</p>
-
-<br>
-
-<hr width="60%">
-
-<h2>🛠️ Tech Stack</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img width="100%" src="./assets/hero-dark.svg" alt="Hey, I'm Sachit! - Full-Stack Developer and AI Enthusiast" />
+</picture>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,java,python,c,javascript,react,html,css,mongodb,mysql,git,github,vscode" />
-</p>
-
-<br>
-
-<hr width="60%">
-
-<h2>🚀 About Me</h2>
-
-<p>
-  🎓 I'm an <b>IT student</b> passionate about technology, software development, and continuous learning.
-  <br><br>
-  💡 I enjoy solving challenging problems, exploring new ideas, and transforming concepts into real-world software solutions.
-  <br><br>
-  🚀 Currently expanding my knowledge in <b>Agentic AI</b>, <b>LangChain</b>, and <b>MCP</b>.
+  <a href="https://github.com/Sachit-281206?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_Repositories-1E293B?style=for-the-badge&logo=github&logoColor=36BCF7" alt="GitHub Repositories" />
+  </a>
+  <a href="https://www.linkedin.com/in/sachit-r-b29274336">
+    <img src="https://img.shields.io/badge/LinkedIn-1E293B?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+  </a>
+  <a href="mailto:sachit28122006@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=A78BFA" alt="Email" />
+  </a>
+  <!-- Add your coding profile links when ready:
+  <a href="https://leetcode.com/u/YOUR_HANDLE/">
+    <img src="https://img.shields.io/badge/LeetCode-1E293B?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
+  </a>
+  <a href="https://codeforces.com/profile/YOUR_HANDLE">
+    <img src="https://img.shields.io/badge/Codeforces-1E293B?style=for-the-badge&logo=codeforces&logoColor=1F8ACB" alt="Codeforces" />
+  </a>
+  <a href="https://www.hackerrank.com/profile/YOUR_HANDLE">
+    <img src="https://img.shields.io/badge/HackerRank-1E293B?style=for-the-badge&logo=hackerrank&logoColor=00EA64" alt="HackerRank" />
+  </a>
+  -->
 </p>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:36BCF7,100:6A5ACD&section=footer"/>
+<img width="100%" src="./assets/divider.svg" alt="" />
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+    <img width="100%" src="./assets/about-dark.svg" alt="About Sachit - Engineering student building full-stack web apps, AI-powered tools, and practicing DSA" />
+  </picture>
+</p>
+
+<img width="100%" src="./assets/divider.svg" alt="" />
+
+## What I Build With
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>⚡ Web &amp; AI Stack</h3>
+      <p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=javascript,typescript,react,html,css,nodejs,expressjs,python,fastapi&perline=4&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=javascript,react,html,css,nodejs,expressjs,python,fastapi&perline=4&theme=light" />
+          <img src="https://skillicons.dev/icons?i=javascript,react,html,css,nodejs,expressjs,python,fastapi&perline=4" alt="Web and AI Stack" />
+        </picture>
+      </p>
+      <p><sub>Frontend UI • REST APIs • AI-Powered Backends</sub></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>🗄️ Databases &amp; Workflow</h3>
+      <p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,git,github,vscode&perline=3&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,git,github,vscode&perline=3&theme=light" />
+          <img src="https://skillicons.dev/icons?i=mongodb,postgres,git,github,vscode&perline=3" alt="Databases and Workflow" />
+        </picture>
+      </p>
+      <p><sub>SQL &amp; NoSQL • Version Control • Dev Environment</sub></p>
+    </td>
+  </tr>
+</table>
+
+## GitHub Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sachit-281206/sachit-281206/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sachit-281206/sachit-281206/output/github-snake.svg" />
+    <img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Sachit-281206/sachit-281206/output/github-snake-dark.svg" />
+  </picture>
+</div>
+
+<div align="center">
+  <img width="100%" src="./assets/divider.svg" alt="" />
+  <p><sub>Thanks for stopping by! Always happy to connect, build, and learn together. 👋</sub></p>
+</div>

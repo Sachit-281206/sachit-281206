@@ -1,0 +1,52 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="258" rx="18" />
+    </clipPath>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#36BCF7" />
+      <stop offset="100%" stop-color="#6A5ACD" />
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="560" y1="90" x2="800" y2="145" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#5B4BBE" />
+    </linearGradient>
+    <radialGradient id="glowTopRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 35) scale(340 220)">
+      <stop offset="0%" stop-color="#6A5ACD" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#6A5ACD" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowBottomLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 235) scale(320 200)">
+      <stop offset="0%" stop-color="#36BCF7" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#36BCF7" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.1" fill="#6A5ACD" fill-opacity="0.10" />
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="258" rx="18" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5" />
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="260" fill="url(#dotGrid)" />
+    <rect x="0" y="0" width="1200" height="260" fill="url(#glowTopRight)" />
+    <rect x="0" y="0" width="1200" height="260" fill="url(#glowBottomLeft)" />
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accentBar)" />
+  </g>
+
+  <rect x="455" y="38" width="290" height="30" rx="15" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <circle cx="476" cy="53" r="7.5" fill="#16A34A" fill-opacity="0.16" />
+  <circle cx="476" cy="53" r="4" fill="#16A34A" />
+  <text x="610" y="57" text-anchor="middle" fill="#475569" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">OPEN TO COLLABORATE &amp; BUILD</text>
+
+  <text x="600" y="132" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1">
+    <tspan fill="#0F172A">Hey, I'm </tspan><tspan fill="url(#nameGrad)">Sachit!</tspan>
+  </text>
+
+  <text x="600" y="176" text-anchor="middle" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">
+    Full-Stack Developer  •  AI Enthusiast  •  Engineering Student
+  </text>
+
+  <text x="600" y="218" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5">
+    <tspan fill="#0284C7">&gt;_ </tspan><tspan fill="#64748B">Learning by building web apps, AI-powered tools &amp; solving DSA</tspan>
+  </text>
+</svg>
