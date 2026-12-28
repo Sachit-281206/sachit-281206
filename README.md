@@ -51,9 +51,9 @@
       <h3>⚡ Web &amp; AI Stack</h3>
       <p>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=javascript,typescript,react,html,css,nodejs,expressjs,python,fastapi&perline=4&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=javascript,react,html,css,nodejs,expressjs,python,fastapi&perline=4&theme=light" />
-          <img src="https://skillicons.dev/icons?i=javascript,react,html,css,nodejs,expressjs,python,fastapi&perline=4" alt="Web and AI Stack" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=javascript%2Ctypescript%2Creact%2Chtml%2Ccss%2Cnodejs%2Cexpressjs%2Cpython%2Cfastapi&perline=5&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=javascript%2Ctypescript%2Creact%2Chtml%2Ccss%2Cnodejs%2Cexpressjs%2Cpython%2Cfastapi&perline=5&theme=light" />
+          <img src="https://skillicons.dev/icons?i=javascript,typescript,react,html,css,nodejs,expressjs,python,fastapi&perline=5" alt="Web and AI Stack" />
         </picture>
       </p>
       <p><sub>Frontend UI • REST APIs • AI-Powered Backends</sub></p>
@@ -62,12 +62,12 @@
       <h3>🗄️ Databases &amp; Workflow</h3>
       <p>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,git,github,vscode&perline=3&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,git,github,vscode&perline=3&theme=light" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb%2Cpostgres%2Cgit%2Cgithub%2Cvscode&perline=3&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb%2Cpostgres%2Cgit%2Cgithub%2Cvscode&perline=3&theme=light" />
           <img src="https://skillicons.dev/icons?i=mongodb,postgres,git,github,vscode&perline=3" alt="Databases and Workflow" />
         </picture>
       </p>
-      <p><sub>SQL &amp; NoSQL • Version Control • Dev Environment</sub></p>
+      <p><sub>SQL &amp; NoSQL • Version Control • Tools</sub></p>
     </td>
   </tr>
 </table>
